@@ -109,7 +109,7 @@ jobs:
           echo "No deployment required."
 
   # -----------------------------------
-  # 4. Dev Deployment
+  # 4. Dev Deployment only
   # -----------------------------------
   deploy-dev:
     needs: [identify-trigger, build]
@@ -125,7 +125,7 @@ jobs:
         run: echo "Deploying application to DEV..."
 
   # -----------------------------------
-  # 5. QA Deployment
+  # 5. QA Deployment only
   # -----------------------------------
   deploy-qa:
     needs: [identify-trigger, build]
@@ -141,7 +141,7 @@ jobs:
         run: echo "Deploying application to QA..."
 
   # -----------------------------------
-  # 6. Production Deployment
+  # 6. Production Deployment only
   # -----------------------------------
   deploy-prod:
     needs: [identify-trigger, build]
